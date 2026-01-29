@@ -7,7 +7,7 @@ This document provides a prioritized list of topics for the AEEE (Amrita Entranc
 ### Physics
 *   **Mechanics:** Questions from topics like Kinematics, Laws of Motion, Work, Energy, and Power, Rotational Motion, and Gravitation are very frequent. A strong understanding of these fundamentals is crucial.
 *   **Electromagnetism:** This is another major area. Focus on Electrostatics, Current Electricity, Magnetic Effects of Current and Magnetism, and Electromagnetic Induction.
-*   **Optics:** Both Ray Optics and Wave Optics are important. Questions on lenses, mirrors, interference, and diffraction are common.
+*   **Optics:** Both Ray O=ptics and Wave Optics are important. Questions on lenses, mirrors, interference, and diffraction are common.
 *   **Modern Physics:** Topics like Dual Nature of Matter and Radiation, Atoms and Nuclei, and Semiconductor Electronics are consistently asked.
 
 ### Chemistry
